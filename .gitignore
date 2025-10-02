@@ -1,0 +1,7 @@
+logs/
+*.pickle
+.vscode/
+*.txt
+*.csv
+models/
+__pycache__/
